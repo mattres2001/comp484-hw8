@@ -70,17 +70,32 @@ footer {
     font-weight: 300;
     font-style: normal;
     text-align: center;
+    background-image: url("../images/background.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#contact {
+    color: white;
+}
+
+.contact-info {
+    background: rgba(138, 174, 211, 0.75);
+    color: black;
 }
 
 .contact-info a {
     padding: 10px;
+    text-decoration: none;
+    color: black;
     display: inline-block;
 }
 
 .profile-image {
     border-radius: 50%;
     object-fit: cover;
-    border: 5px solid #8AAED3;
+    /* border: 5px solid #8AAED3; */
 }
 
 .column-narrow {
@@ -94,6 +109,26 @@ footer {
     width: 70%;
     float: left;
     min-height: 225px;
+}
+
+nav {
+    height: 8vh;
+    display: flex;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+    padding: 1rem;
+    gap: 2rem;
+    z-index: 1000;
+    background-color: #1E2128;
+}
+
+nav a {
+    margin: 0;
+    padding: 20px;
+    cursor: pointer;
+    text-decoration: none;
+    color: white;
 }
 
 /* Work Experience
